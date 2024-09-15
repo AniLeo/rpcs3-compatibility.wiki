@@ -1,0 +1,1 @@
+Welcome to the rpcs3-compatibility wiki!
