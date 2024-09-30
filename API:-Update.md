@@ -4,7 +4,7 @@ Returns a json object with `Content-Type: application/json`
 ### Query Parameters
 | Parameter  | Description     | Accepted values |
 | ---------- | --------------- | --------------- |
-| api        | API version     | ["v1", "v2"]    |
+| api        | API version     | ["v1", "v2", "v3"]    |
 | c          | Commit hash     | string, alphanumeric, strlen >= 7 |
 | os_type    | OS type         | ["windows", "linux", "macos", "freebsd"] |
 | os_arch    | OS architecture | ["x64", "arm64"] | 
