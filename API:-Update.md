@@ -1,7 +1,7 @@
 #### Endpoint: https://update.rpcs3.net/
 Returns a json object with `Content-Type: application/json`
 
-### Query Parameters
+### Query Parameters (GET)
 | Parameter  | Version | Description     | Accepted values |
 | ---------- | ------- | --------------- | --------------- |
 | api        | >= v1   | API version     | ["v1", "v2", "v3"]    |
