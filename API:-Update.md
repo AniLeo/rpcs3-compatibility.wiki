@@ -2,13 +2,13 @@
 Returns a json object with `Content-Type: application/json`
 
 ### Query Parameters
-| Parameter  | Description     | Accepted values |
-| ---------- | --------------- | --------------- |
-| api        | API version     | ["v1", "v2", "v3"]    |
-| c          | Commit hash     | string, alphanumeric, strlen >= 7 |
-| os_type    | OS type         | ["windows", "linux", "macos", "freebsd"] |
-| os_arch    | OS architecture | ["x64", "arm64"] | 
-| os_version | OS version      | string, semver2-style, MAJOR.MINOR.PATCH |
+| Parameter  | Version | Description     | Accepted values |
+| ---------- | ------- | --------------- | --------------- |
+| api        | >= v1   | API version     | ["v1", "v2", "v3"]    |
+| c          | >= v1   | Commit hash     | string, alphanumeric, strlen >= 7 |
+| os_type    | >= v3   | OS type         | ["windows", "linux", "macos", "freebsd"] |
+| os_arch    | >= v3   | OS architecture | ["x64", "arm64"] | 
+| os_version | >= v3   | OS version      | string, semver2-style, MAJOR.MINOR.PATCH |
 
 ### Return Codes
 | Value | Description |
